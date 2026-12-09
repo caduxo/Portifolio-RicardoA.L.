@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ricardo Antunes Lourenço — Portfólio</title>
+  <meta name="description" content="Portfólio de Ricardo Antunes Lourenço, estudante de Cinema e Audiovisual na ESPM São Paulo: trabalhos, conteúdo autoral e uso de IA generativa.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Fontes do Google Fonts (licença SIL Open Font License) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Special+Elite&display=swap" rel="stylesheet">
+
+  <!-- Todo o visual fica no arquivo externo style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Link de acessibilidade: quem navega pelo teclado pula direto para o conteúdo -->
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ================= CABEÇALHO + MENU ================= -->
+  <header class="topo">
+    <div class="container topo-interno">
+      <a class="logo" href="#inicio" aria-label="Ricardo Antunes Lourenço — voltar ao início">
+        <span class="logo-monograma" aria-hidden="true">R</span>
+        <span class="logo-nome">Ricardo Antunes</span>
+      </a>
+
+      <nav class="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="#inicio">início</a></li>
+          <li><a href="#trabalhos">trabalhos</a></li>
+          <li><a href="#autoral">autoral</a></li>
+          <li><a href="#ia">uso de IA</a></li>
+          <li><a href="#contato">contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ================= CENA 01 · INÍCIO / SOBRE MIM ================= -->
+    <section id="inicio" class="secao hero" aria-labelledby="titulo-inicio">
+      <div class="container hero-grade">
+
+        <div class="hero-texto">
+          <p class="rotulo">cena 01 — início</p>
+          <h1 id="titulo-inicio">
+            <span class="classico">Oi, eu sou</span>
+            <span class="destaque">Ricardo<span class="ponto">.</span></span>
+          </h1>
+
+          <p class="hero-subtitulo">Cinema e Audiovisual · ESPM São Paulo · roteiro e direção</p>
+
+          <div class="sobre">
+            <h2>Sobre mim</h2>
+            <!-- Texto escrito pelo Ricardo, sem nenhuma alteração da IA
+                 (só foi dividido em parágrafos). -->
+            <p>Me chamo Ricardo Antunes Lourenço, sou de Valinhos, no interior de São Paulo, e curso Cinema e Audiovisual na ESPM São Paulo. Antes disso, estudei Film &amp; Television por três semestres na DePaul University, em Chicago, experiência que ampliou minha formação técnica e meu repertório.</p>
+            <p>Meu principal interesse está no roteiro e na direção, e meu objetivo é atuar como diretor e roteirista e, no futuro, ter meu próprio estúdio de produção. Já comecei esse caminho com a idealização da Triplo 3 Produções, produtora que almejo  fundar um dia  e que ainda está nos primeiros passos.</p>
+            <p>Fora do cinema, gosto de ler história, filosofia, arquitetura e teologia, temas que alimentam a forma como penso, conto histórias e faço arte</p>
+          </div>
+
+          <ul class="tags" aria-label="Interesses">
+            <li>roteiro</li>
+            <li>direção</li>
+            <li>história</li>
+            <li>filosofia</li>
+            <li>arquitetura</li>
+            <li>teologia</li>
+          </ul>
+
+          <div class="botoes">
+            <a class="botao botao-cheio" href="#trabalhos">ver trabalhos ↓</a>
+            <a class="botao botao-vazado" href="#contato">falar comigo</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="avatar">
+            <div class="avatar-moldura">
+              <img src="img/ricardo.jpg" alt="Retrato de Ricardo Antunes Lourenço, de óculos e barba, com camisa polo cinza-escura, em frente a um fundo claro" width="900" height="900">
+            </div>
+            <figcaption>Foto: tirada por um fotógrafo na ESPM</figcaption>
+          </figure>
+
+          <!-- Engrenagens girando (decorativas). Os "dentes" são o contorno tracejado
+               de um círculo: stroke-dasharray desenha traços e espaços em volta dele
+               (24 dentes na grande, 12 na pequena). -->
+          <svg class="engrenagem engrenagem-grande" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <linearGradient id="brilho-latao" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e8cd85"/>
+                <stop offset="0.55" stop-color="#c9a24a"/>
+                <stop offset="1" stop-color="#8a6a26"/>
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="86" fill="none" stroke="#a9852f" stroke-width="20" stroke-dasharray="13.51 9"/>
+            <circle cx="100" cy="100" r="80" fill="url(#brilho-latao)"/>
+            <circle cx="100" cy="100" r="74" fill="none" stroke="#5c4415" stroke-width="1.5"/>
+            <path id="circulo-texto" d="M100,100 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0" fill="none"/>
+            <text textLength="330" lengthAdjust="spacing">
+              <textPath href="#circulo-texto">CINEMA ❦ ROTEIRO ❦ DIREÇÃO ❦</textPath>
+            </text>
+            <circle cx="100" cy="100" r="20" fill="#0d1a14" stroke="#5c4415" stroke-width="4"/>
+          </svg>
+          <svg class="engrenagem engrenagem-pequena" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="40" fill="none" stroke="#8f4f2a" stroke-width="14" stroke-dasharray="12.57 8.37"/>
+            <circle cx="50" cy="50" r="36" fill="#b5683a"/>
+            <circle cx="50" cy="50" r="28" fill="none" stroke="#6e3a1c" stroke-width="1.5"/>
+            <circle cx="50" cy="50" r="11" fill="#0d1a14" stroke="#6e3a1c" stroke-width="3"/>
+          </svg>
+
+          <!-- "Ficha técnica": adesivo com informações rápidas -->
+          <aside class="agora" aria-label="Ficha técnica">
+            <p class="agora-titulo">ficha técnica</p>
+            <p>de: Valinhos, SP</p>
+            <p>curso: Cinema e Audiovisual, ESPM</p>
+            <p>antes: DePaul University, Chicago</p>
+            <p>projeto: Triplo 3 Produções</p>
+          </aside>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Faixa de filme animada (decorativa, por isso aria-hidden) -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa-trilho">
+        <span>cinema e audiovisual ❦ roteiro ❦ direção ❦ história ❦ filosofia ❦ arquitetura ❦ teologia ❦ cinema e audiovisual ❦ roteiro ❦ direção ❦ história ❦ filosofia ❦ arquitetura ❦ teologia ❦&nbsp;</span>
+        <span>cinema e audiovisual ❦ roteiro ❦ direção ❦ história ❦ filosofia ❦ arquitetura ❦ teologia ❦ cinema e audiovisual ❦ roteiro ❦ direção ❦ história ❦ filosofia ❦ arquitetura ❦ teologia ❦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ================= CENA 02 · TRABALHOS DA DISCIPLINA ================= -->
+    <section id="trabalhos" class="secao trabalhos" aria-labelledby="titulo-trabalhos">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <p class="rotulo">cena 02 — trabalhos da disciplina</p>
+          <h2 id="titulo-trabalhos" class="titulo-secao">O que eu <em>fiz</em> no semestre</h2>
+          <p class="secao-intro">Uma seleção dos trabalhos de Pensamento Computacional, com o que cada um me ensinou.</p>
+        </header>
+
+        <!-- Cada trabalho é uma "ficha": imagens de um lado, texto do outro.
+             Para adicionar mais um, copie um <article class="card"> inteiro.
+             Os textos "o que aprendi" foram escritos pelo Ricardo e estão sem alteração. -->
+        <div class="grade-trabalhos">
+
+          <!-- Trabalho 1: imagens com IA (cartaz + storyboard) -->
+          <article class="card">
+            <div class="card-galeria">
+              <a class="card-imagem" href="img/homem-do-vale-cartaz.jpg" target="_blank" rel="noopener">
+                <img src="img/homem-do-vale-cartaz.jpg" alt="Cartaz gerado com IA para o filme fictício O Homem do Vale: um jovem de visual punk corre em primeiro plano, perseguido por um homem de bigode e jaqueta de couro marrom, dentro de uma fábrica abandonada com feixes de luz azulada" width="1672" height="940" loading="lazy">
+              </a>
+              <a class="card-imagem" href="img/homem-do-vale-storyboard.jpg" target="_blank" rel="noopener">
+                <img src="img/homem-do-vale-storyboard.jpg" alt="Storyboard de seis quadros gerado com IA: a perseguição de Lince por Bruno dentro da fábrica abandonada, com saltos, esconderijos e as botas de Lince correndo sobre o chão molhado" width="1672" height="940" loading="lazy">
+              </a>
+            </div>
+            <div class="card-corpo">
+              <span class="card-numero">Nº 01</span>
+              <h3>O Homem do Vale</h3>
+              <p class="aviso-ia">imagens geradas com IA — ChatGPT</p>
+              <p>Em grupo com Max, Teo e Pedro, criamos o cartaz e um storyboard de seis quadros para um filme de terror fictício passado em Valinhos. O prompt definia os personagens fixos (Lince e Bruno), o figurino, a paleta azul-escura, a fábrica abandonada como cenário, o ângulo de câmera e restrições como "sem texto legível".</p>
+              <div class="aprendi">
+                <strong>o que aprendi</strong>
+                <p>Na atividade de imagens com IA eu aprendi que escrever um prompt é muito parecido com escrever uma decupagem. Quando separei o pedido em partes, com consistência visual, quadro atual, iluminação e restrições, a IA conseguiu manter quase tudo que eu queria. O figurino do Lince e do Bruno saiu bem fiel, com os spikes, o couro preto, a jaqueta marrom envelhecida e a camisa manchada. A fábrica abandonada com neblina, os feixes de luz entrando pelas janelas quebradas e o azul escuro dominando tudo ficaram exatamente no clima de terror que eu imaginava. Percebi que quanto mais específico eu sou na descrição do personagem, até no tecido e no acabamento da roupa, mais fácil fica manter ele igual de uma imagem para outra.</p>
+                <p>Também percebi os limites. Eu pedi um contra plongée e ele saiu bem mais sutil do que eu queria. No meu próprio prompt eu escrevi que os dois estavam do lado esquerdo do quadro, então a IA teve que decidir sozinha onde colocar o Bruno. Isso me mostrou que a IA não adivinha a minha intenção, ela segue o que está escrito, e se o texto é ambíguo o resultado também vai ser. No storyboard isso ficou ainda mais claro. Os personagens continuaram reconhecíveis nos seis quadros, mas a linguagem de câmera foi interpretada de um jeito solto. O close no pé virou um plano mais aberto, o pulo da plataforma ficou parecendo uma queda na escada e no último quadro, que era pra mostrar ele escondido e escapando, o Bruno aparece logo atrás, o que muda o sentido da cena. Aprendi que pra ter controle de verdade é melhor gerar quadro por quadro e revisar cada um antes de seguir, do mesmo jeito que eu faria com um storyboardista.</p>
+              </div>
+              <div class="card-links">
+                <a class="link-seta" href="img/homem-do-vale-storyboard.jpg" target="_blank" rel="noopener">ver storyboard ↗</a>
+                <a class="link-seta" href="trabalhos/o-homem-do-vale.pdf" target="_blank" rel="noopener">prompt completo (PDF) ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trabalho 2: planilha da avaliação em grupo -->
+          <article class="card">
+            <div class="card-galeria">
+              <a class="card-imagem" href="trabalhos/avaliacao-semana6.pdf" target="_blank" rel="noopener">
+                <img src="img/planilha-semana6.jpg" alt="Recorte da planilha de produção, com colunas como Tipo de Cena, Departamento, Orçamento, Locação, Minutos, Viável e Status Cronograma" width="1200" height="750" loading="lazy">
+              </a>
+            </div>
+            <div class="card-corpo">
+              <span class="card-numero">Nº 02</span>
+              <h3>Planilha de produção — Semana 6</h3>
+              <p>Avaliação em grupo com uma planilha de 400 cenas de uma produção audiovisual. Usamos fórmulas com SE e E para classificar cada cena quanto à viabilidade e ao cronograma, e montamos um gráfico de colunas com a quantidade de cenas por status.</p>
+              <div class="aprendi">
+                <strong>o que aprendi</strong>
+                <p>Na planilha eu aprendi a usar o SE junto com o E pra testar duas condições ao mesmo tempo e a trabalhar com faixas de valor, separando as cenas que cabem na diária, as que precisam de revisão e as que precisam ser replanejadas. A parte que mais me pegou foi o SE aninhado. Acabei dividindo as situações em colunas separadas e foi aí que entendi a lógica de verdade, porque o SE aninhado é só colocar o próximo SE no lugar do resultado falso, testando as faixas em ordem. Também aprendi na prática que a referência acompanha a linha quando eu arrasto a fórmula, então se a primeira linha aponta pra célula errada o erro vai pra coluna inteira. E entendi que o gráfico só é confiável quando os totais vêm de um CONT.SE puxando direto da aba Dados, e não de números digitados.</p>
+              </div>
+              <div class="card-links">
+                <a class="link-seta" href="trabalhos/avaliacao-semana6.pdf" target="_blank" rel="noopener">ver planilha (PDF) ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trabalho 3: Noite Incerta (imagem feita com IA) -->
+          <article class="card">
+            <div class="card-galeria">
+              <a class="card-imagem" href="img/noite-incerta.jpg" target="_blank" rel="noopener">
+                <img src="img/noite-incerta.jpg" alt="Imagem gerada com IA: numa rua molhada à noite, um homem de máscara pedala uma bicicleta com sacolas de frutas em frente a uma padaria, enquanto um saxofonista toca sob um guarda-chuva na calçada, com prédios iluminados ao fundo" width="1408" height="768" loading="lazy">
+              </a>
+            </div>
+            <div class="card-corpo">
+              <span class="card-numero">Nº 03</span>
+              <h3>Noite Incerta</h3>
+              <p class="aviso-ia">imagem gerada com IA — Gemini</p>
+              <p>Imagem criada para uma competição de fotografia feita com IA: uma noite chuvosa numa rua do centro, em que um ciclista carregando sacolas de frutas passa em frente a uma padaria enquanto um saxofonista toca debaixo do guarda-chuva.</p>
+              <div class="aprendi">
+                <strong>o que aprendi</strong>
+                <p>Eu aprendi a melhorar meus prompts.</p>
+              </div>
+              <div class="card-links">
+                <a class="link-seta" href="img/noite-incerta.jpg" target="_blank" rel="noopener">ver imagem ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Fechamento do "o que aprendi", escrito pelo Ricardo -->
+        <figure class="reflexao">
+          <blockquote>
+            <p>No fim as duas atividades me ensinaram a mesma coisa por caminhos diferentes. Tanto a IA quanto a planilha fazem exatamente o que eu escrevo, e não o que eu quis dizer. O trabalho está em pensar com clareza antes, seja num prompt ou numa fórmula, e isso é muito parecido com o set, onde uma decupagem mal escrita vira problema na diária.</p>
+          </blockquote>
+          <figcaption>— o que ficou do semestre</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= CENA 03 · CONTEÚDO AUTORAL ================= -->
+    <section id="autoral" class="secao autoral" aria-labelledby="titulo-autoral">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <p class="rotulo">cena 03 — conteúdo autoral</p>
+          <h2 id="titulo-autoral" class="titulo-secao">Feito <em>à mão</em>, sem IA</h2>
+          <p class="secao-intro">Projetos que fiz em outras disciplinas, sem nenhuma ferramenta de IA generativa. Amigos deram uma mão em partes pontuais, e isso está creditado em cada peça.</p>
+        </header>
+
+        <!-- Os vídeos vêm do YouTube (requisito de vídeo/áudio). youtube-nocookie.com é o
+             modo de privacidade do YouTube: não grava cookies até a pessoa dar play. -->
+        <div class="lista-pecas">
+
+          <!-- Peça 1: mini documentário. Capa à esquerda; texto e vídeo à direita. -->
+          <article class="peca peca-filme">
+            <span class="selo">100%<br>autoral<br>sem IA</span>
+            <figure class="peca-cartaz">
+              <img src="img/terra-da-garoa-capa.jpg" alt="Capa do documentário Terra da Garoa: esquina do centro de São Paulo com pedestres atravessando a rua, casarões antigos e o Edifício Altino Arantes ao fundo, sob céu nublado. No alto, o título e a assinatura Por Ricardo A. L." width="900" height="1301" loading="lazy">
+              <figcaption>Capa do documentário.</figcaption>
+            </figure>
+            <div class="peca-texto">
+              <h3>Terra da Garoa</h3>
+              <p class="peca-meta">
+                <time datetime="2026-11">novembro de 2026</time> · mini documentário · Linguagens do Audiovisual
+              </p>
+              <p class="peca-creditos">Realização: Ricardo Antunes Lourenço · Narração: Teodoro Barbaro</p>
+              <h4>como foi feita</h4>
+              <!-- Texto escrito pelo Ricardo, sem alteração -->
+              <p>Terra da Garoa nasceu da vontade de contar a subida, o auge e a queda da arquitetura e do urbanismo de São Paulo só com fontes e dados, sem entrevistas. Escrevi o roteiro como uma linha do tempo, do Plano de Avenidas de Prestes Maia até as calçadas de hoje. Juntei um filme americano de propaganda dos anos 40, ilustrações do próprio Plano de Avenidas e imagens que gravei com o iPhone no centro, na Paulista, em Higienópolis, na periferia e do alto do Edifício Itália. Editei no Premiere Pro. O que mais deu trabalho foi a narração do Teodoro Barbaro: gravar e depois encaixar cada frase na imagem certa, para que a data, o número e o lugar aparecessem juntos.</p>
+              <a class="link-seta" href="https://youtu.be/vsjk3Sr5Qkk" target="_blank" rel="noopener">assistir no YouTube ↗</a>
+            </div>
+            <figure class="peca-midia peca-video">
+              <iframe src="https://www.youtube-nocookie.com/embed/vsjk3Sr5Qkk" title="Terra da Garoa — mini documentário" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <figcaption>Vídeo publicado no canal da Triplo 3 Produções no YouTube.</figcaption>
+            </figure>
+          </article>
+
+          <!-- Peça 2: A Besta -->
+          <article class="peca">
+            <span class="selo">100%<br>autoral<br>sem IA</span>
+            <figure class="peca-midia">
+              <iframe src="https://www.youtube-nocookie.com/embed/Hdnhoah9tK4" title="A Besta" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <figcaption>Vídeo publicado no canal da Triplo 3 Produções no YouTube.</figcaption>
+            </figure>
+            <div class="peca-texto">
+              <h3>A Besta</h3>
+              <p class="peca-meta">
+                <time datetime="2026-12">dezembro de 2026</time> · vídeo · História da Arte Audiovisual
+              </p>
+              <p class="peca-creditos">Realização: Ricardo Antunes Lourenço · Câmera: Davi</p>
+              <h4>como foi feita</h4>
+              <!-- Texto escrito pelo Ricardo, sem alteração -->
+              <p>A Besta começou com outra imagem, alguém entre duas plantas em chamas olhando com indiferença para a câmera. Foi mudando até virar um homem com uma maçã mordida, o fruto proibido, sentado diante de um jardim trancado atrás do vidro. Filmei no campus da ESPM com o iPhone e editei no Premiere Pro, juntando o que gravei com imagens de arquivo, vídeos de bancos de imagem e o final de Dr. Fantástico, de Kubrick. O que mais deu trabalho foi a edição, que tive que fazer com pouco tempo.</p>
+              <a class="link-seta" href="https://youtu.be/Hdnhoah9tK4" target="_blank" rel="noopener">assistir no YouTube ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CENA 04 · COMO USEI IA ================= -->
+    <section id="ia" class="secao ia" aria-labelledby="titulo-ia">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <p class="rotulo">cena 04 — como usei IA</p>
+          <h2 id="titulo-ia" class="titulo-secao">IA como <em>apoio</em>, não como autora</h2>
+          <p class="secao-intro">As ferramentas de IA generativa usadas neste portfólio, para que serviram e o que é resultado do meu próprio trabalho. Tudo também está registrado na Ficha B.</p>
+        </header>
+
+        <div class="ia-ferramentas">
+          <article class="ferramenta">
+            <h3 class="ferramenta-nome">Claude</h3>
+            <p class="ferramenta-empresa">Anthropic · via Claude Code</p>
+            <dl>
+              <dt>para quê</dt>
+              <dd>Gerar o código HTML e CSS do site (estrutura, layout, cores, animações e versão para celular), recortar e otimizar as imagens, e redigir as descrições curtas dos trabalhos a partir dos meus arquivos.</dd>
+              <dt>o que é meu</dt>
+              <dd>A direção visual (clássica, belle époque e steampunk, em verde e latão), a escolha de todos os conteúdos e da imagem de fundo, e os textos "sobre mim", "o que aprendi" e "como foi feita".</dd>
+            </dl>
+          </article>
+
+          <article class="ferramenta">
+            <h3 class="ferramenta-nome">ChatGPT</h3>
+            <p class="ferramenta-empresa">OpenAI</p>
+            <dl>
+              <dt>para quê</dt>
+              <dd>Gerar o cartaz e o storyboard de "O Homem do Vale" (trabalho #01).</dd>
+              <dt>o que é meu</dt>
+              <dd>O prompt, escrito pelo grupo: personagens, figurino, cenário, enquadramento, iluminação e restrições.</dd>
+            </dl>
+          </article>
+
+          <article class="ferramenta">
+            <h3 class="ferramenta-nome">Gemini</h3>
+            <p class="ferramenta-empresa">Google</p>
+            <dl>
+              <dt>para quê</dt>
+              <dd>Gerar a imagem "Noite Incerta" (trabalho #03).</dd>
+              <dt>o que é meu</dt>
+              <dd>Os prompts, que fui escrevendo e melhorando até chegar na imagem final.</dd>
+            </dl>
+          </article>
+        </div>
+
+        <div class="ia-divisao">
+          <div class="coluna coluna-ia">
+            <h3>feito com apoio de IA</h3>
+            <ul>
+              <li>Código HTML e CSS do site (Claude)</li>
+              <li>Descrições curtas dos trabalhos, a partir dos meus arquivos (Claude)</li>
+              <li>Ícone do site e engrenagens em SVG (Claude)</li>
+              <li>Cartaz e storyboard de "O Homem do Vale" (ChatGPT)</li>
+              <li>Imagem "Noite Incerta" (Gemini)</li>
+            </ul>
+          </div>
+          <div class="coluna coluna-eu">
+            <h3>feito por mim</h3>
+            <ul>
+              <li>O texto "sobre mim", sem nenhuma alteração da IA</li>
+              <li>O prompt de "O Homem do Vale" (em grupo)</li>
+              <li>A planilha da Semana 6 (em grupo)</li>
+              <li>Os vídeos "Terra da Garoa" e "A Besta", e a capa do documentário (com a ajuda de amigos, creditada)</li>
+              <li>A escolha da imagem de fundo</li>
+              <li>O "o que aprendi" de cada trabalho</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CENA 05 · CONTATO ================= -->
+    <section id="contato" class="secao contato" aria-labelledby="titulo-contato">
+      <div class="container">
+        <div class="contato-caixa">
+          <p class="rotulo">cena 05 — contato</p>
+          <h2 id="titulo-contato">Vamos conversar?</h2>
+          <p>Quer ver mais do meu trabalho ou conversar sobre algum projeto? Me encontra por aqui:</p>
+
+          <div class="contato-links">
+            <a class="contato-link" href="https://github.com/caduxo" target="_blank" rel="noopener">
+              <small>github ↗</small>
+              <span>github.com/caduxo</span>
+            </a>
+            <a class="contato-link" href="mailto:ricardolourenco2022@outlook.com.br">
+              <small>e-mail</small>
+              <span>ricardolourenco2022@outlook.com.br</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="rodape">
+    <div class="container rodape-grade">
+      <div>
+        <h2>Créditos das mídias</h2>
+        <ul>
+          <li>Retrato de Ricardo: tirado por um fotógrafo na ESPM.</li>
+          <li>Cartaz e storyboard de "O Homem do Vale": gerados com IA (ChatGPT, OpenAI) a partir de prompt do grupo Max, Teo, Pedro e Ricardo.</li>
+          <li>"Noite Incerta": imagem gerada com IA (Gemini, Google).</li>
+          <li>Planilha da Semana 6: trabalho em grupo da disciplina.</li>
+          <li>"Terra da Garoa" (vídeo e capa) e "A Besta": obras de Ricardo Antunes Lourenço, feitas sem IA. Narração de Teodoro Barbaro em "Terra da Garoa" e câmera de Davi em "A Besta".</li>
+          <li>Material de terceiros dentro dos vídeos: em "Terra da Garoa", um filme americano de propaganda dos anos 1940 e ilustrações do Plano de Avenidas de Prestes Maia; em "A Besta", imagens de arquivo, vídeos de bancos de imagem e o final de "Dr. Fantástico" (Stanley Kubrick, 1964).</li>
+          <li>Imagem de fundo: foto de arquivo do Viaduto do Chá e do Theatro Municipal de São Paulo (início do século XX), a partir de uma versão colorizada com a assinatura "WJ", exibida aqui em tom sépia.</li>
+          <li>Ícone do site e engrenagens: SVG feito em código com IA (Claude, Anthropic).</li>
+          <li>Fontes Playfair Display, Cinzel, EB Garamond e Special Elite: Google Fonts, licença SIL Open Font License.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Aviso de uso de IA generativa</h2>
+        <p>Este portfólio usou IA generativa como apoio. O código HTML e CSS foi gerado com o Claude (Anthropic) e revisado por mim, e as descrições curtas dos trabalhos foram redigidas com apoio do Claude a partir dos meus arquivos. As imagens feitas com IA estão identificadas nos trabalhos. Tudo está registrado na Ficha B.</p>
+        <p>O texto "sobre mim", os textos "o que aprendi" e as peças da seção "conteúdo autoral" foram feitos por mim, sem IA generativa.</p>
+      </div>
+    </div>
+    <div class="container rodape-base">
+      <p>© 2026 Ricardo Antunes Lourenço · feito com HTML + CSS · hospedado no GitHub Pages</p>
+      <a href="#inicio">voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
